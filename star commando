@@ -1,0 +1,11 @@
+Star Commando — Unity Step 1 (Space Starter)
+Unity 2022.3 LTS
+
+• Procedural Starfield + Lighting
+• Player Rig + Basic Spaceship with controls (W/S thrust, A/D yaw, Mouse pitch, Q/E roll, Shift boost)
+• Auto Bootstrap: add SceneBootstrapper.cs to any empty scene and press Play
+
+Import:
+1) Create new 3D (URP optional) project.
+2) Add an empty GameObject in your scene called "Bootstrap" and attach Scripts/Space/SceneBootstrapper.cs
+3) Press Play.
